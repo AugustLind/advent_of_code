@@ -1,0 +1,14 @@
+# .NET build output
+bin/
+obj/
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Compiled Advent of Code executables
+/02/day_2
+/03/day_3
+/04/day_4
