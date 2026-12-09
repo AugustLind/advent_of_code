@@ -16,5 +16,6 @@ languages while working through the annual December programming puzzles.
 | 6 | Go |
 | 7 | C# |
 | 8 | MATLAB |
+| 9 | Java | 
 
 
