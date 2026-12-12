@@ -19,3 +19,4 @@ languages while working through the annual December programming puzzles.
 | 9 | Java | 
 | 10 | R | 
 | 11 | Ruby |
+| 12 | Elixir |
